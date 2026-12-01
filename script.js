@@ -8,16 +8,16 @@ let todasAsNaves = [];
 
 // Mapeamento manual com as fotos mais clássicas e garantidas
 const imagensManuais = {
-  "CR90 corvette": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=600&auto=format&fit=crop&q=80",
-  "Star Destroyer": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=600&auto=format&fit=crop&q=80",
-  "Sentinel-class landing craft": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?w=600&auto=format&fit=crop&q=80",
-  "Death Star": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=600&auto=format&fit=crop&q=80",
-  "Millennium Falcon": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80",
-  "Y-wing": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&auto=format&fit=crop&q=80",
-  "X-wing": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80",
-  "TIE Advanced x1": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80",
-  "Executor": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=600&auto=format&fit=crop&q=80",
-  "Slave I": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80"
+  "CR90 corvette": "https://static.wikia.nocookie.net/starwars/images/3/39/CR90.png/revision/latest?cb=20140412000103",
+  "Star Destroyer": "https://lumiere-a.akamaihd.net/v1/images/Star-Destroyer_ab6b94bb.jpeg?region=0%2C50%2C1600%2C800",
+  "Sentinel-class landing craft": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUuM-lyk776ZlGV0Qx3GDK7_UlYzhc7td19S0s70yQYiUpo6ffIf4m-Y&s=10",
+  "Death Star": "https://super.abril.com.br/wp-content/uploads/2018/07/567051f40e2163522f011fe5death-star-ii_b5760154.jpeg",
+  "Millennium Falcon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaeUW6ch2Ne7Gc-eIzFxLbfZmFmzWhA0ujG7Qxs1T8zQZI9CA7bZY5d4I&s=10",
+  "Y-wing": "https://upload.wikimedia.org/wikipedia/commons/0/02/Y-Wing.webp?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
+  "X-wing": "https://static.wikia.nocookie.net/starwars/images/5/57/Black_One_BF2.png/revision/latest?cb=20170825000542",
+  "TIE Advanced x1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1YQf69RvkxV7uhie35CmhnB64o58Vu9O-RHoGjFOtyZZwhFGvI1gJGYtN&s=10",
+  "Executor": "https://static.wikia.nocookie.net/starwars/images/3/30/Executor_BF2.png/revision/latest?cb=20230405071103",
+  "Rebel transport": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKirmmtOAYCfdjduVhxfhoXp_Lec4UelYJ18G_pBWYqjuQBbZKlDjGknE&s=10"
 };
 
 // Função para buscar as naves de forma direta e super rápida
