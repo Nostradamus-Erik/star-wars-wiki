@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Wars - Wiki de Naves</title>
+  <!-- Conectando o nosso arquivo de estilo (CSS) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho da página -->
+  <header>
+    <h1>🚀 Star Wars: Wiki de Naves</h1>
+    <p>Explore as principais naves da galáxia diretamente da API oficial!</p>
+  </header>
+
+  <!-- Área de filtros por classe de nave -->
+  <nav class="filtros">
+    <button class="btn-filtro ativo" data-classe="todas">Todas as Naves</button>
+    <button class="btn-filtro" data-classe="starfighter">Caças (Starfighters)</button>
+    <button class="btn-filtro" data-classe="freighter">Cargueiros (Freighters)</button>
+    <button class="btn-filtro" data-classe="destroyer">Destróieres (Star Destroyers)</button>
+  </nav>
+
+  <!-- Conteúdo principal onde as naves vão aparecer -->
+  <main>
+    <!-- Mensagem de carregamento enquanto a API responde -->
+    <div id="loading" class="loading">Carregando dados da galáxia... 🛸</div>
+
+    <!-- Grade onde o JavaScript vai criar os cards das naves -->
+    <section id="lista-naves" class="grid-naves"></section>
+  </main>
+
+  <!-- Rodapé simples -->
+  <footer>
+    <p>Desenvolvido com dados da SWAPI 🌌</p>
+  </footer>
+
+  <!-- Conectando o nosso arquivo de lógica (JavaScript) -->
+  <script src="script.js"></script>
+</body>
+</html>

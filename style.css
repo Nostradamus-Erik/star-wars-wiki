@@ -1,0 +1,146 @@
+/* Configurações gerais e reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b0c10;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background: linear-gradient(180deg, #161822 0%, #0b0c10 100%);
+  border-bottom: 2px solid #ffe81f;
+}
+
+header h1 {
+  color: #ffe81f; /* Amarelo clássico de Star Wars */
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+header p {
+  color: #a0a5b5;
+  font-size: 1rem;
+}
+
+/* Botões de Filtro */
+.filtros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 1.5rem 1rem;
+}
+
+.btn-filtro {
+  background-color: #1f2833;
+  color: #ffffff;
+  border: 1px solid #45a29e;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-filtro:hover {
+  background-color: #45a29e;
+  color: #0b0c10;
+}
+
+.btn-filtro.ativo {
+  background-color: #ffe81f;
+  color: #0b0c10;
+  border-color: #ffe81f;
+}
+
+/* Área principal */
+main {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 3rem;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ffe81f;
+  margin: 2rem 0;
+}
+
+/* Grade de Cards das Naves */
+.grid-naves {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Estilo individual de cada Card */
+.card-nave {
+  background-color: #161822;
+  border: 1px solid #2c3144;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-nave:hover {
+  transform: translateY(-5px);
+  border-color: #ffe81f;
+}
+
+.card-nave img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  background-color: #0f1118;
+  border-bottom: 1px solid #2c3144;
+}
+
+.card-info {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card-info h2 {
+  color: #ffe81f;
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.card-info p {
+  font-size: 0.9rem;
+  color: #c5c6c7;
+}
+
+.card-info strong {
+  color: #66fcf1;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  background-color: #161822;
+  border-top: 1px solid #2c3144;
+  color: #888;
+  font-size: 0.9rem;
+}
